@@ -4,7 +4,8 @@ A responsive image gallery built with **React** and **Tailwind CSS**. It fetches
 
 **Live Demo:** [add your Vercel/Netlify link here]
 
-![Gallery App Screenshot](./screenshot.png)
+![Gallery App Screenshot](<img width="1812" height="891" alt="Screenshot 2026-12-06 120518" src="https://github.com/user-attachments/assets/59f6537d-2fac-4385-96fc-90794c0d6e95" />
+)
 
 ## Features
 
